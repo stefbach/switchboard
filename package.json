@@ -3,6 +3,7 @@
   "version": "0.0.30",
   "private": true,
   "description": "A desktop app for browsing, searching, and managing CLI coding sessions",
+  "homepage": "https://github.com/doctly/switchboard",
   "author": "Doctly <support@doctly.ai>",
   "main": "main.js",
   "scripts": {
